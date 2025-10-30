@@ -1,0 +1,43 @@
+{
+  "retailers": [
+    {
+      "name": "Walmart",
+      "search_url_template": "https://www.walmart.com/search?q={query}",
+      "enabled": true
+    },
+    {
+      "name": "Costco",
+      "search_url_template": "https://www.costco.com/CatalogSearch?keyword={query}",
+      "enabled": true
+    },
+    {
+      "name": "Best Buy",
+      "search_url_template": "https://www.bestbuy.com/site/searchpage.jsp?st={query}",
+      "enabled": true
+    },
+    {
+      "name": "Target",
+      "search_url_template": "https://www.target.com/s?searchTerm={query}",
+      "enabled": true
+    },
+    {
+      "name": "Amazon",
+      "search_url_template": "https://www.amazon.com/s?k={query}",
+      "enabled": true
+    }
+  ],
+  "personal_discounts": [
+    {
+      "name": "Target RedCard",
+      "description": "5% off all Target purchases",
+      "discount_percentage": 5.0,
+      "applicable_retailers": ["Target"]
+    },
+    {
+      "name": "Best Buy Membership",
+      "description": "Exclusive member pricing",
+      "discount_percentage": 3.0,
+      "applicable_retailers": ["Best Buy"]
+    }
+  ]
+}
